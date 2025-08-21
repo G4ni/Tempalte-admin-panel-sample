@@ -1,0 +1,54 @@
+{
+  "name": "VpnUser",
+  "type": "object",
+  "properties": {
+    "username": {
+      "type": "string",
+      "description": "VPN username"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "online",
+        "offline"
+      ],
+      "description": "Current connection status"
+    },
+    "last_login": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last login date"
+    },
+    "login_count": {
+      "type": "number",
+      "description": "Total number of logins"
+    },
+    "bytes_sent": {
+      "type": "number",
+      "description": "Total bytes sent"
+    },
+    "bytes_received": {
+      "type": "number",
+      "description": "Total bytes received"
+    },
+    "packets_sent": {
+      "type": "number",
+      "description": "Total packets sent"
+    },
+    "packets_received": {
+      "type": "number",
+      "description": "Total packets received"
+    },
+    "created_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "username"
+  ]
+}

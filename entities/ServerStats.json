@@ -1,0 +1,40 @@
+{
+  "name": "ServerStats",
+  "type": "object",
+  "properties": {
+    "cpu_usage": {
+      "type": "number",
+      "description": "CPU usage percentage"
+    },
+    "memory_usage": {
+      "type": "number",
+      "description": "Memory usage percentage"
+    },
+    "disk_usage": {
+      "type": "number",
+      "description": "Disk usage percentage"
+    },
+    "uptime": {
+      "type": "number",
+      "description": "Server uptime in seconds"
+    },
+    "bandwidth_rx": {
+      "type": "number",
+      "description": "Bandwidth received in bytes"
+    },
+    "bandwidth_tx": {
+      "type": "number",
+      "description": "Bandwidth transmitted in bytes"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "cpu_usage",
+    "memory_usage",
+    "disk_usage",
+    "uptime"
+  ]
+}

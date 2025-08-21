@@ -1,0 +1,42 @@
+{
+  "name": "CleanupLog",
+  "type": "object",
+  "properties": {
+    "cleanup_type": {
+      "type": "string",
+      "enum": [
+        "manual",
+        "automatic"
+      ],
+      "description": "Type of cleanup performed"
+    },
+    "users_removed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of usernames that were removed"
+    },
+    "users_count": {
+      "type": "number",
+      "description": "Number of users removed"
+    },
+    "criteria": {
+      "type": "string",
+      "description": "Cleanup criteria used"
+    },
+    "executed_by": {
+      "type": "string",
+      "description": "Admin who executed the cleanup"
+    },
+    "execution_time": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "cleanup_type",
+    "users_removed",
+    "users_count"
+  ]
+}
